@@ -1,0 +1,27 @@
+# Rust build artifacts
+/target
+**/*.rs.bk
+
+# Whisper models & large binary weights
+*.bin
+*.gguf
+*.onnx
+models/
+
+# Audio buffers, runtime locks, PIDs & logs
+*.wav
+*.pcm
+*.raw
+*.ogg
+*.log
+*.pid
+*.lock
+!Cargo.lock
+
+# Backups, environment & secrets
+_backup_*
+.env
+.env.*
+*.key
+*.pem
+.DS_Store

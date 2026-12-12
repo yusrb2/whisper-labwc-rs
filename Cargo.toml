@@ -1,0 +1,19 @@
+[package]
+name = "voice-rs"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "voice-core"
+path = "src/bin/voice_core.rs"
+
+[[bin]]
+name = "voice-wake"
+path = "src/bin/voice_wake.rs"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
